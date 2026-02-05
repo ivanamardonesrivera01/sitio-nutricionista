@@ -1,0 +1,250 @@
+/* variables */
+:root {
+    --blanco: #ffffff;
+    --oscuro: #212121;
+    --primario: #127361;
+    --gris: #757575;
+}
+/* base */
+html {
+    font-size: 62.5%;
+}
+body {
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+}
+/* tipografía */
+.titulo {
+    text-align: center;
+    font-size: 3.8rem;
+}
+.titulo span {
+    font-size: 2rem;
+}
+/* hamburguesa */
+.hamburguesa {
+    font-size: 3rem;
+    background: none;
+    border: none;
+    color: #127361;
+    cursor: pointer;
+}
+/* Layout general */
+.contenedor {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+/* header index */
+.header--home {
+    background-image: url("../assets/img/mujer.verduras.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+/* header simple */
+.header {
+    background-color: #ffffff;
+}
+/* Barra superior logo + nav */
+.header-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 6rem;
+}
+/* navegación */
+.nav {
+    display: flex;
+    gap: 3rem;
+}
+.nav a {
+    color:#127361;
+    text-decoration: none;
+    font-weight: 500;
+}
+/* navegacion simple */
+.header-simple .nav a {
+    color:#ffffff;
+}
+/* logo */
+.logo img {
+height: 45px;
+width: auto;
+}
+/* hero solo index */
+.hero {
+    display: flex;
+    align-items: center;
+    height: calc(100vh - 90px);
+    padding-left: 4rem;
+    color: #ffffff;
+}
+.hero h1 {
+    font-size: 3.5rem;
+    max-width: 600px;
+    line-height: 1.2;
+}
+/* Media Queries */
+@media (min-width: 768px) {
+    .sobre-mi-grid {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        gap: 6rem;
+    }
+    .sobre-mi-imagen img {
+        max-width: 380px;
+    }
+}
+@media (min-width: 1024px) {
+    .sobre-mi-imagen img {
+        max-width: 460px;
+    }
+}
+
+/* Sobre mí */
+.sobre-mi {
+    padding: 8rem 0;
+    background-color: #ffffff;
+}
+.sobre-mi-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    text-align: center;
+}
+.sobre-mi-imagen img {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 1rem;
+    flex: 1;
+    margin: 0 auto;
+}
+.sobre-mi-texto h2 {
+    font-size: 3.2rem;
+    color:#127361;
+    margin-bottom: 2rem;
+    flex: 1;
+}
+.sobre-mi-texto p {
+    font-size: 1.8rem;
+    line-height: 1.6;
+    color:#127361;
+    text-align: justify; 
+}
+/* pag sobre mi */
+.sobre-mi-foto {
+    position: relative;
+}
+.sobre-mi-foto img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 1rem;
+    display: block;
+}
+.sobre-mi-frase {
+    position: absolute;
+    max-width: 80%;
+    top: 50%;
+    left: 45%;
+    transform: translate(-5%, -50%);
+    z-index: 2;
+    color: #127361;
+    font-size: 2.2rem;
+    font-style: italic;
+    text-align: justify;
+    padding: 2rem;
+    background-color: rgba (0, 0, 0, 0.45);
+    border-radius: 1rem;
+}
+.frase {
+    color: #757575;
+}
+/* pag servicios */
+.servicios-foto {
+    position: relative;
+}
+.servicios-foto img {
+    width: 100%;
+    max-width: 460px;
+    border-radius: 1rem;
+    display: block;
+}
+.servicios-texto {
+    position: absolute;
+    max-width: 80%;
+    top: 50%;
+    left: 45%;
+    transform: translate(-5%, -50%);
+    z-index: 2;
+    color: #127361;
+    font-size: 1.8rem;
+    font-style: italic;
+    text-align: justify;
+    padding: 2rem;
+    background-color: rgba (0, 0, 0, 0.45);
+    border-radius: 1rem;
+}
+.servicio-card {
+    background-color: #ffffff;
+    border-radius: 1.5rem ;
+    padding: 3rem;
+    margin-bottom: 3rem;
+}
+.servicio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3rem;
+}
+.servicio-header h3 {
+    font-size: 2rem;
+    line-height: 1.3;
+    max-width: 70%;
+}
+.servicio-header h4 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    white-space: nowrap;
+    color: #ffffff;
+    background-color: #127361;
+    padding: 1.2rem 2rem;
+    border-radius: 1.2rem;
+}
+.servicio-info {
+    display: flex;
+    gap: 4rem;
+    margin-top: 2rem;
+    font-size: 1.6rem;
+}
+/* pag politicas */
+.politicas {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 6rem;
+    align-items: center;
+    padding: 8rem 0;
+}
+.politicas-titulo {
+    font-size: 3.6rem;
+    color:#127361;
+}
+.politicas-box {
+    background-color:#127361 ;
+    color: #ffffff;
+    padding: 4rem;
+    border-radius: 1.5rem;
+}
+.politicas-box ol {
+    padding-left: 2rem;
+}
+.politicas-box li {
+    font-size: 1.6rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+.politicas-box strong {
+    font-weight: 600;
+}
+/* contacto */
